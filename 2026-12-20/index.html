@@ -40,6 +40,16 @@ footer { font-size:12px; opacity:.85; margin-top:24px; }
 .btn:active, .rk a:active { transform:translateY(1px); }
 .btn:focus-visible, .rk a:focus-visible { outline:3px solid var(--card-fg); outline-offset:3px; }
 @media (prefers-reduced-motion:reduce) { .btn, .rk a { transition:none; } }
+/* 写真（楽天の「画像のみ」のリンク）。写真は楽天のサーバーから出る。ダウンロードしない */
+:root { --ph-frame:#e6e6ea; --ph-bg:#fff; }
+.rk-photo { margin:0 0 12px; text-align:center; }
+.rk-photo a { display:inline-block; border-radius:16px; transition:transform .12s cubic-bezier(.2,0,0,1); }
+.rk-photo img { display:block; width:min(200px,60vw); height:auto; border-radius:14px; background:var(--ph-bg); outline:1px solid var(--ph-frame); }
+.rk-photo a:hover img { outline-color:var(--card-fg); }
+.rk-photo a:active { transform:translateY(1px); }
+.rk-photo a:focus-visible { outline:3px solid var(--card-fg); outline-offset:3px; }
+.rk-photo figcaption { font-size:12px; opacity:.6; margin-top:4px; }
+@media (prefers-reduced-motion:reduce) { .rk-photo a { transition:none; } }
 </style>
 </head>
 <body><main>

@@ -40,6 +40,16 @@ footer { font-size:12px; opacity:.85; margin-top:24px; }
 .btn:active, .rk a:active { transform:translateY(1px); }
 .btn:focus-visible, .rk a:focus-visible { outline:3px solid var(--card-fg); outline-offset:3px; }
 @media (prefers-reduced-motion:reduce) { .btn, .rk a { transition:none; } }
+/* 写真（楽天の「画像のみ」のリンク）。写真は楽天のサーバーから出る。ダウンロードしない */
+:root { --ph-frame:#e6e6ea; --ph-bg:#fff; }
+.rk-photo { margin:0 0 12px; text-align:center; }
+.rk-photo a { display:inline-block; border-radius:16px; transition:transform .12s cubic-bezier(.2,0,0,1); }
+.rk-photo img { display:block; width:min(200px,60vw); height:auto; border-radius:14px; background:var(--ph-bg); outline:1px solid var(--ph-frame); }
+.rk-photo a:hover img { outline-color:var(--card-fg); }
+.rk-photo a:active { transform:translateY(1px); }
+.rk-photo a:focus-visible { outline:3px solid var(--card-fg); outline-offset:3px; }
+.rk-photo figcaption { font-size:12px; opacity:.6; margin-top:4px; }
+@media (prefers-reduced-motion:reduce) { .rk-photo a { transition:none; } }
 </style>
 </head>
 <body><main>
@@ -55,6 +65,7 @@ footer { font-size:12px; opacity:.85; margin-top:24px; }
   </div>
   <ul><li>壁や天井に映すにゃ</li><li>自動でピントが合うとの声にゃ</li></ul>
   <p class="reason">家族で大きな画面を囲めるにゃ</p>
+  <figure class="rk-photo"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b3aaf8f.f33771cb.5b3aaf90.8300fe4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgbft-ltd%2Fne-bula-cpl3%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5b3aaf8f.f33771cb.5b3aaf90.8300fe4e/?me_id=1317132&item_id=10031227&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fgbft-ltd%2Fcabinet%2Fimage44%2Fne-bula-cpl3_1.jpg%3F_ex%3D240x240&s=240x240&t=pict" border="0" style="margin:2px" alt="" title=""></a><figcaption>写真：楽天市場のお店のページより</figcaption></figure>
   <a class="btn" href="https://www.amazon.co.jp/s?k=Anker+Nebula+Capsule+3+D2425N11" rel="sponsored noopener" target="_blank">Amazonで見るにゃ</a>
   <div class="rk"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b3aaf8f.f33771cb.5b3aaf90.8300fe4e/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fgbft-ltd%2Fne-bula-cpl3%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MSwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">プロジェクターを楽天市場で見るにゃ</a></div>
 </section><section class="item">
@@ -65,6 +76,7 @@ footer { font-size:12px; opacity:.85; margin-top:24px; }
   </div>
   <ul><li>ボタン1つで再生との声にゃ</li><li>スピーカーにつないで聴くにゃ</li></ul>
   <p class="reason">スピーカーにつなぎ部屋で流せるにゃ</p>
+  <figure class="rk-photo"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b2b7b5f.e764bd0e.5b2b7b60.c299ebc0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4961310149543%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5b2b7b5f.e764bd0e.5b2b7b60.c299ebc0/?me_id=1270903&item_id=11251398&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fr-kojima%2Fcabinet%2Fn0000000327%2F4961310149543_1.jpg%3F_ex%3D240x240&s=240x240&t=pict" border="0" style="margin:2px" alt="" title=""></a><figcaption>写真：楽天市場のお店のページより</figcaption></figure>
   <a class="btn" href="https://www.amazon.co.jp/s?k=%E3%82%AA%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB+%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%83%97%E3%83%AC%E3%83%BC%E3%83%A4%E3%83%BC+AT-LP60X+DGM" rel="sponsored noopener" target="_blank">Amazonで見るにゃ</a>
   <div class="rk"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b2b7b5f.e764bd0e.5b2b7b60.c299ebc0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fr-kojima%2F4961310149543%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">レコード機を楽天市場で見るにゃ</a></div>
 </section><section class="item">
@@ -75,6 +87,7 @@ footer { font-size:12px; opacity:.85; margin-top:24px; }
   </div>
   <ul><li>すぐ暖まるとの声にゃ</li><li>たたむと小さいとの声にゃ</li></ul>
   <p class="reason">映画の間もひざ元をぬくぬくにゃ</p>
+  <figure class="rk-photo"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b10187d.f8abe1c0.5b10187e.047ef4e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F7342820013%2F&link_type=pict&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5b10187d.f8abe1c0.5b10187e.047ef4e2/?me_id=1357621&item_id=10470001&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fyamada-denki%2Fcabinet%2Fa07000067%2F7342820013.jpg%3F_ex%3D240x240&s=240x240&t=pict" border="0" style="margin:2px" alt="" title=""></a><figcaption>写真：楽天市場のお店のページより</figcaption></figure>
   <a class="btn" href="https://www.amazon.co.jp/s?k=%E3%83%91%E3%83%8A%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF+%E9%9B%BB%E6%B0%97%E3%81%B2%E3%81%96%E6%8E%9B%E3%81%91+%E3%81%8F%E3%82%8B%E3%81%91%E3%81%A3%E3%81%A8+DC-H5" rel="sponsored noopener" target="_blank">Amazonで見るにゃ</a>
   <div class="rk"><a href="https://hb.afl.rakuten.co.jp/ichiba/5b10187d.f8abe1c0.5b10187e.047ef4e2/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fyamada-denki%2F7342820013%2F&link_type=text&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJ0ZXh0Iiwic2l6ZSI6IjI0MHgyNDAiLCJuYW0iOjEsIm5hbXAiOiJyaWdodCIsImNvbSI6MSwiY29tcCI6ImRvd24iLCJwcmljZSI6MCwiYm9yIjoxLCJjb2wiOjEsImJidG4iOjEsInByb2QiOjAsImFtcCI6ZmFsc2V9" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">電気ひざ掛けを楽天市場で見るにゃ</a></div>
 </section>
